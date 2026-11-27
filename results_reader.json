@@ -1,0 +1,62 @@
+{
+  "margin_threshold_picked_on_dev": -1.0,
+  "test_no_threshold": {
+    "answerable_correct": 0.85,
+    "answerable_wrongly_refused": 0.0,
+    "unanswerable_correctly_refused": 0.0,
+    "unanswerable_hallucinated": 1.0,
+    "balanced": 0.425
+  },
+  "test_native_null_rule": {
+    "answerable_correct": 0.805,
+    "answerable_wrongly_refused": 0.105,
+    "unanswerable_correctly_refused": 0.78,
+    "unanswerable_hallucinated": 0.21999999999999997,
+    "balanced": 0.7925
+  },
+  "test_with_dev_threshold": {
+    "answerable_correct": 0.81,
+    "answerable_wrongly_refused": 0.08,
+    "unanswerable_correctly_refused": 0.71,
+    "unanswerable_hallucinated": 0.29000000000000004,
+    "balanced": 0.76
+  },
+  "answer_comes_from_gold_passage": 0.9938271604938271,
+  "tradeoff_on_test": {
+    "-4": {
+      "answerable_correct": 0.84,
+      "answerable_wrongly_refused": 0.035,
+      "unanswerable_correctly_refused": 0.575,
+      "unanswerable_hallucinated": 0.42500000000000004,
+      "balanced": 0.7075
+    },
+    "-2": {
+      "answerable_correct": 0.81,
+      "answerable_wrongly_refused": 0.075,
+      "unanswerable_correctly_refused": 0.675,
+      "unanswerable_hallucinated": 0.32499999999999996,
+      "balanced": 0.7425
+    },
+    "0": {
+      "answerable_correct": 0.805,
+      "answerable_wrongly_refused": 0.105,
+      "unanswerable_correctly_refused": 0.78,
+      "unanswerable_hallucinated": 0.21999999999999997,
+      "balanced": 0.7925
+    },
+    "2": {
+      "answerable_correct": 0.77,
+      "answerable_wrongly_refused": 0.155,
+      "unanswerable_correctly_refused": 0.855,
+      "unanswerable_hallucinated": 0.14500000000000002,
+      "balanced": 0.8125
+    },
+    "4": {
+      "answerable_correct": 0.7,
+      "answerable_wrongly_refused": 0.245,
+      "unanswerable_correctly_refused": 0.91,
+      "unanswerable_hallucinated": 0.08999999999999997,
+      "balanced": 0.8049999999999999
+    }
+  }
+}
