@@ -1,0 +1,22 @@
+{
+  "retrieval_recall@3": {
+    "dev": 0.9,
+    "test": 0.935
+  },
+  "threshold_picked_on_dev": 0.648,
+  "test_prompt_only": {
+    "answerable_correct": 0.55,
+    "answerable_wrongly_refused": 0.03,
+    "unanswerable_correctly_refused": 0.05,
+    "unanswerable_hallucinated": 0.95,
+    "balanced": 0.30000000000000004
+  },
+  "test_with_threshold": {
+    "answerable_correct": 0.145,
+    "answerable_wrongly_refused": 0.73,
+    "unanswerable_correctly_refused": 0.855,
+    "unanswerable_hallucinated": 0.14500000000000002,
+    "balanced": 0.5
+  },
+  "citation_points_to_gold_passage": 0.0
+}
